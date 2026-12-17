@@ -45,16 +45,12 @@
     "slow_down_layer_time": [
         "10"
     ],
-    "supertack_plate_temp": [
-        "40"
-    ],
-    "supertack_plate_temp_initial_layer": [
-        "40"
-    ],
+    "supertack_plate_temp": ["0"],
+    "supertack_plate_temp_initial_layer": ["0"],
     "additional_cooling_fan_speed": [
         "70"
     ],
-    "filament_flow_support": ["standard","high_flow"],
+    "filament_flow_support": ["standard"],
     "pellet_flow_coefficient": [
         "0.4157"
     ],
